@@ -1,0 +1,443 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Oxanium , sans-serif;
+}
+
+body {
+    background-color: #49006b;
+    color: #fff;
+}
+
+body a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1024px;
+    width: 98%;
+    margin: 0 auto;
+}
+
+.container h1 img {
+    max-width: 70%;
+}
+
+header {
+    padding: 16px 0 0;
+    border-bottom: 5px solid #A6FF00;
+    margin-bottom: 56px;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu > li {
+    float: left;
+    padding: 16px;
+    border-top: 4px solid transparent;
+    position: relative;
+    font-size: 20px;
+}
+
+.menu li:hover {
+    border-color: #A6FF00;
+}
+
+.menu li:hover .submenu {
+    display: block;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 300px;
+    border: 3px solid #A6FF00;
+    list-style: none;
+    background-color: #49006b; 
+}
+
+.submenu li {
+    padding: 8px;
+}
+
+.conteudo {
+    display: grid;
+    grid-template-columns: 75% 25%;
+}
+
+aside {
+    padding-left: 40px;
+}
+
+section h2 {
+    margin: 32px 0;
+}
+
+h2 {
+    font-size: 48px;
+    color: #A6FF00;
+}
+
+h3 {
+    margin-bottom: 16px;
+    font-size: 32px;
+}
+
+.categorias {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1%;
+    align-items: stretch;
+}
+
+.produtos {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.produtos img {
+    max-width: 100%;
+    border: 5px solid #A6FF00;
+    margin-bottom: 8px;
+}
+
+.produtos .info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.categorias .produtos a {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    text-decoration: none;
+    color: inherit;
+}
+
+.preco {
+    margin-top: auto;
+    padding-top: 16px;
+    margin-bottom: 16px;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.antigo {
+    font-size: 24px;
+    color: #7e7b80;
+}
+
+button {
+    background-color: #A6FF00;
+    color: #430063;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 24px;
+}
+
+button:hover {
+    background-color: #8dd400da;
+}
+
+.botao button, .produtos button {
+    width: 100%;
+}
+
+.pesquisar {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 5px 15px;
+    border: 2px solid #A6FF00;
+    width: 400px;
+    flex-shrink: 0;
+}
+
+.pesquisar input {
+    border: none;
+    background: transparent;
+    outline: none;
+    padding: 8px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.pesquisar button {
+    background-color: #A6FF00;
+    color: #430063;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 0;
+    transition: transform 0.2s ease;
+}
+
+.pesquisar button:hover {
+    background-color: #8cd400;
+    transform: scale(1.05);
+}
+
+.destaque .produtos a {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.destaque .produtos .info p {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.destaque .produtos .info button {
+    width: 100%;
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+.loja {
+    margin-top: 16px;
+    display: flex;
+}
+
+.loja img {
+    margin-right: 16px;
+    border: 5px solid #A6FF00;
+}
+
+.loja h3 {
+    font-size: 24px;
+}
+
+.preco {
+    border: #A6FF00;
+}
+
+footer {
+    margin-top: 64px;
+    border-top: 5px solid #A6FF00;
+}
+
+footer .credits {
+    font-size: 20px;
+    text-align: center;
+    padding: 16px;
+}
+
+footer .credits a{
+    color: #A6FF00;
+    font-weight: bolder;
+}
+
+@media screen and (max-width: 640px) {
+    
+    .conteudo, .categorias, .loja {
+        display: block;
+    }
+
+    .acoes {
+        display: none;
+    }
+
+    .container {
+        max-width: 90%;
+    }
+
+    .destaque .produtos a {
+        display: block;
+        font-size: 1.5em;
+    }
+
+    .destaque img {
+        width: 100%;
+    }
+
+    .categorias .produtos, .loja img {
+        margin-bottom: 32px;
+        width: 100%;
+    }
+
+    aside {
+        padding-left: 0;
+    }
+
+    header .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    header h1 {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    h2, h3 {
+        text-align: center;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        text-align: left;
+        padding-left: 20px;
+    }
+
+    .menu > li {
+        float: none;
+        display: block;
+        width: 100%;
+    }
+
+    .submenu {
+        display: block;
+        width: 100%;
+        position: relative;
+        border: none;
+    }
+
+    .botao-menu {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 16px;
+    }
+
+    .botao-menu button {
+        padding: 0 20px;    
+        width: auto;        
+        min-width: 120px;   
+    }
+
+    .loja {
+        display: block;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+
+    .loja img {
+        width: 100%;
+        display: block;
+    }
+
+    .novidades img {
+        width: 100%;
+    }
+
+    .pesquisar {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+    aside {
+        padding-left: 0;
+    }
+    
+    .conteudo, .categorias, .loja {
+        display: block;
+    }
+    
+    .container {
+        max-width: 95%;
+    }
+
+    .menu {
+        display: flex ; 
+    }
+
+    .categorias {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr) ;
+        gap: 2%;
+    }
+
+    .botao-menu {
+        display: none;
+    }
+
+    .loja {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;    
+        gap: 20px;
+    }
+
+    .loja img {
+        margin-right: 0; 
+        width: 100%;     
+    }
+
+    .destaque .produtos a {
+        display: block;
+        font-size: 1.5em;
+    }
+
+    .destaque .produtos img {
+        width: 100%;
+    }
+
+    .pesquisar {
+        width: 350px;
+    }
+
+    .novidades  {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2%;  
+        align-items: stretch;
+    }
+
+    .novidades .produtos a {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .novidades .produtos button {
+        margin-top: auto;
+    }   
+    
+    
+
+    
+} 
+
+@media screen and (min-width: 1024px) {
+    .botao-menu {
+        display: none;
+    }
+    
+    .menu {
+        display: flex ;
+    }
+}
+
+
